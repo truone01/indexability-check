@@ -49,7 +49,6 @@ Exit code 1 means at least one URL isn't indexable, so it can fail a pipeline.
 
 It reads the HTML the server returns. It doesn't run JavaScript, so a `noindex` injected client-side isn't seen (Google may render it). It checks what's true now. It doesn't watch for changes between deploys, or for edits made outside your pipeline (a CMS setting, a plugin update, a CDN rule).
 
-If you look after **many client sites**, a hosted version is in development, **CrawlCanary**: it checks your important URLs every hour and emails you the moment one stops being indexable, whatever caused it. It isn't available yet. Price and waitlist: https://crawlcanary.2-29-18-178.sslip.io/?ref=github
 
 ## Test
 
